@@ -1,0 +1,11 @@
+stage,n
+input_lines,541909
+input_lines_missing_id,135080
+qualifying_lines,353985
+customer_invoices,16579
+customer_dates,15044
+customer_ids,3916
+included_customers,2771
+included_day30_repeats,428
+multiple_invoices_day0,104
+multiple_invoices_day0_and_later_day30,20

@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="310" height="563" viewBox="0 0 310 563" role="img" aria-labelledby="title desc">
+<title id="title">30-day repeat purchase rates by first observed purchase month, UK, 2011</title>
+<desc id="desc">Among 2,771 IDs, 15.45% purchased on another day and 18.48% had another invoice, including same-day invoices. Each row uses the same 10 to 26 percent scale. Monthly counts are in cohorts.csv.</desc>
+<rect width="310" height="563" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" font-weight="400" style="font-variant-numeric:tabular-nums">
+<text x="4.00" y="18" font-size="15" fill="#232323" text-anchor="start">30-day repeat purchase rates</text>
+<text x="4.00" y="37" font-size="14" fill="#232323" text-anchor="start">UK, by month of first observed purchase, 2011</text>
+<circle cx="10.00" cy="57" r="4" fill="#865e31" stroke="#865e31" stroke-width="1"/>
+<text x="24.00" y="62" font-size="15" fill="#232323" text-anchor="start">Purchase on another day (days 1–30)</text>
+<circle cx="10.00" cy="80" r="4" fill="white" stroke="#232323" stroke-width="1.6"/>
+<text x="24.00" y="85" font-size="15" fill="#232323" text-anchor="start">Second invoice (days 0–30)</text>
+<text x="4.00" y="123" font-size="15" fill="#515151" text-anchor="start">Month</text>
+<text x="78.00" y="123" font-size="15" fill="#515151" text-anchor="end">IDs</text>
+<text x="99.00" y="123" font-size="15" fill="#515151" text-anchor="middle">10</text>
+<line x1="99.00" y1="132" x2="99.00" y2="438" stroke="#e2e2e2" stroke-width="1"/>
+<text x="147.25" y="123" font-size="15" fill="#515151" text-anchor="middle">14</text>
+<line x1="147.25" y1="132" x2="147.25" y2="438" stroke="#e2e2e2" stroke-width="1"/>
+<text x="195.50" y="123" font-size="15" fill="#515151" text-anchor="middle">18</text>
+<line x1="195.50" y1="132" x2="195.50" y2="438" stroke="#e2e2e2" stroke-width="1"/>
+<text x="243.75" y="123" font-size="15" fill="#515151" text-anchor="middle">22</text>
+<line x1="243.75" y1="132" x2="243.75" y2="438" stroke="#e2e2e2" stroke-width="1"/>
+<text x="292.00" y="123" font-size="15" fill="#515151" text-anchor="middle">26</text>
+<line x1="292.00" y1="132" x2="292.00" y2="438" stroke="#e2e2e2" stroke-width="1"/>
+<line x1="4.00" y1="438" x2="302.00" y2="438" stroke="#a4a4a4" stroke-width="1"/>
+<g data-cohort="2011-01"><title>Jan, 357 IDs. Purchase on another day 16.53%, second invoice 19.61%.</title>
+<text x="4.00" y="152" font-size="15" fill="#232323" text-anchor="start">Jan</text>
+<text x="78.00" y="152" font-size="15" fill="#232323" text-anchor="end">357</text>
+<line x1="177.73" y1="147" x2="214.89" y2="147" stroke="#858585" stroke-width="1.35"/>
+<circle cx="177.73" cy="147" r="4" fill="#865e31" stroke="#865e31" stroke-width="1"/>
+<circle cx="214.89" cy="147" r="4" fill="white" stroke="#232323" stroke-width="1.6"/>
+</g>
+<g data-cohort="2011-02"><title>Feb, 340 IDs. Purchase on another day 13.53%, second invoice 15.59%.</title>
+<text x="4.00" y="182" font-size="15" fill="#232323" text-anchor="start">Feb</text>
+<text x="78.00" y="182" font-size="15" fill="#232323" text-anchor="end">340</text>
+<line x1="141.57" y1="177" x2="166.41" y2="177" stroke="#858585" stroke-width="1.35"/>
+<circle cx="141.57" cy="177" r="4" fill="#865e31" stroke="#865e31" stroke-width="1"/>
+<circle cx="166.41" cy="177" r="4" fill="white" stroke="#232323" stroke-width="1.6"/>
+</g>
+<g data-cohort="2011-03"><title>Mar, 419 IDs. Purchase on another day 12.17%, second invoice 16.47%.</title>
+<text x="4.00" y="212" font-size="15" fill="#232323" text-anchor="start">Mar</text>
+<text x="78.00" y="212" font-size="15" fill="#232323" text-anchor="end">419</text>
+<line x1="125.20" y1="207" x2="177.02" y2="207" stroke="#858585" stroke-width="1.35"/>
+<circle cx="125.20" cy="207" r="4" fill="#865e31" stroke="#865e31" stroke-width="1"/>
+<circle cx="177.02" cy="207" r="4" fill="white" stroke="#232323" stroke-width="1.6"/>
+</g>
+<g data-cohort="2011-04"><title>Apr, 277 IDs. Purchase on another day 14.44%, second invoice 16.25%.</title>
+<text x="4.00" y="242" font-size="15" fill="#232323" text-anchor="start">Apr</text>
+<text x="78.00" y="242" font-size="15" fill="#232323" text-anchor="end">277</text>
+<line x1="152.56" y1="237" x2="174.34" y2="237" stroke="#858585" stroke-width="1.35"/>
+<circle cx="152.56" cy="237" r="4" fill="#865e31" stroke="#865e31" stroke-width="1"/>
+<circle cx="174.34" cy="237" r="4" fill="white" stroke="#232323" stroke-width="1.6"/>
+</g>
+<g data-cohort="2011-05"><title>May, 256 IDs. Purchase on another day 12.50%, second invoice 18.36%.</title>
+<text x="4.00" y="272" font-size="15" fill="#232323" text-anchor="start">May</text>
+<text x="78.00" y="272" font-size="15" fill="#232323" text-anchor="end">256</text>
+<line x1="129.16" y1="267" x2="199.83" y2="267" stroke="#858585" stroke-width="1.35"/>
+<circle cx="129.16" cy="267" r="4" fill="#865e31" stroke="#865e31" stroke-width="1"/>
+<circle cx="199.83" cy="267" r="4" fill="white" stroke="#232323" stroke-width="1.6"/>
+</g>
+<g data-cohort="2011-06"><title>Jun, 214 IDs. Purchase on another day 14.49%, second invoice 17.29%.</title>
+<text x="4.00" y="302" font-size="15" fill="#232323" text-anchor="start">Jun</text>
+<text x="78.00" y="302" font-size="15" fill="#232323" text-anchor="end">214</text>
+<line x1="153.11" y1="297" x2="186.93" y2="297" stroke="#858585" stroke-width="1.35"/>
+<circle cx="153.11" cy="297" r="4" fill="#865e31" stroke="#865e31" stroke-width="1"/>
+<circle cx="186.93" cy="297" r="4" fill="white" stroke="#232323" stroke-width="1.6"/>
+</g>
+<g data-cohort="2011-07"><title>Jul, 168 IDs. Purchase on another day 19.64%, second invoice 23.21%.</title>
+<text x="4.00" y="332" font-size="15" fill="#232323" text-anchor="start">Jul</text>
+<text x="78.00" y="332" font-size="15" fill="#232323" text-anchor="end">168</text>
+<line x1="215.32" y1="327" x2="258.40" y2="327" stroke="#858585" stroke-width="1.35"/>
+<circle cx="215.32" cy="327" r="4" fill="#865e31" stroke="#865e31" stroke-width="1"/>
+<circle cx="258.40" cy="327" r="4" fill="white" stroke="#232323" stroke-width="1.6"/>
+</g>
+<g data-cohort="2011-08"><title>Aug, 141 IDs. Purchase on another day 12.77%, second invoice 15.60%.</title>
+<text x="4.00" y="362" font-size="15" fill="#232323" text-anchor="start">Aug</text>
+<text x="78.00" y="362" font-size="15" fill="#232323" text-anchor="end">141</text>
+<line x1="132.36" y1="357" x2="166.58" y2="357" stroke="#858585" stroke-width="1.35"/>
+<circle cx="132.36" cy="357" r="4" fill="#865e31" stroke="#865e31" stroke-width="1"/>
+<circle cx="166.58" cy="357" r="4" fill="white" stroke="#232323" stroke-width="1.6"/>
+</g>
+<g data-cohort="2011-09"><title>Sep, 276 IDs. Purchase on another day 17.03%, second invoice 18.84%.</title>
+<text x="4.00" y="392" font-size="15" fill="#232323" text-anchor="start">Sep</text>
+<text x="78.00" y="392" font-size="15" fill="#232323" text-anchor="end">276</text>
+<line x1="183.79" y1="387" x2="205.64" y2="387" stroke="#858585" stroke-width="1.35"/>
+<circle cx="183.79" cy="387" r="4" fill="#865e31" stroke="#865e31" stroke-width="1"/>
+<circle cx="205.64" cy="387" r="4" fill="white" stroke="#232323" stroke-width="1.6"/>
+</g>
+<g data-cohort="2011-10"><title>Oct, 323 IDs. Purchase on another day 21.98%, second invoice 24.15%.</title>
+<text x="4.00" y="422" font-size="15" fill="#232323" text-anchor="start">Oct</text>
+<text x="78.00" y="422" font-size="15" fill="#232323" text-anchor="end">323</text>
+<line x1="243.53" y1="417" x2="269.67" y2="417" stroke="#858585" stroke-width="1.35"/>
+<circle cx="243.53" cy="417" r="4" fill="#865e31" stroke="#865e31" stroke-width="1"/>
+<circle cx="269.67" cy="417" r="4" fill="white" stroke="#232323" stroke-width="1.6"/>
+</g>
+<g data-cohort="Pooled"><title>All, 2,771 IDs. Purchase on another day 15.45%, second invoice 18.48%.</title>
+<text x="4.00" y="464" font-size="15" fill="#232323" text-anchor="start">All</text>
+<text x="78.00" y="464" font-size="15" fill="#232323" text-anchor="end">2,771</text>
+<line x1="164.69" y1="459" x2="201.25" y2="459" stroke="#858585" stroke-width="1.35"/>
+<circle cx="164.69" cy="459" r="4" fill="#865e31" stroke="#865e31" stroke-width="1"/>
+<circle cx="201.25" cy="459" r="4" fill="white" stroke="#232323" stroke-width="1.6"/>
+<text x="154.69" y="464" font-size="15" fill="#232323" text-anchor="end">15.45%</text>
+<text x="211.25" y="464" font-size="15" fill="#232323" text-anchor="start">18.48%</text>
+</g>
+<text x="195.50" y="105" font-size="15" fill="#232323" text-anchor="middle">Repeat rate (%)</text>
+<text x="4.00" y="495" font-size="14" fill="#515151" text-anchor="start">Day 0 is the first observed purchase.</text>
+<text x="4.00" y="529" font-size="14" fill="#515151" text-anchor="start">Source: Chen (2015), UCI Online Retail.</text>
+<text x="4.00" y="548" font-size="14" fill="#515151" text-anchor="start">CC BY 4.0</text>
+</g></svg>
